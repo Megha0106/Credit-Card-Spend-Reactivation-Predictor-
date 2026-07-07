@@ -20,7 +20,10 @@ Client --> API Gateway (:8000, routing) --> Model Service (:8001, inference)
 reactivation_microservices/
 ├── requirements.txt
 ├── data/BankChurners.csv
-├── training/train.py            # offline: produces model.pkl
+├── training/               
+│   ├── eda.py                   #   exploratory data analysis
+│   ├── tain.py                  #   train and produces model
+│   └── BankChurners.csv         #   dataset for model training 
 ├── model_service/               # ML service (:8001)
 │   ├── main.py                  #   POST /predict
 │   ├── pipeline.py              #   Pipe-and-Filter (4 filters)
