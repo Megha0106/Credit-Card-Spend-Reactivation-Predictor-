@@ -42,9 +42,10 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## 1. Train the model
+## 1. Data analysis and model training
 
 ```bash
+python training/eda.py
 python training/train.py     
 ```
 
